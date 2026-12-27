@@ -22,14 +22,6 @@
 
   <h3>⏱ This Week I Coded</h3>
 
-<!--START_SECTION:waka-->
 
-```txt
-From: 24 October 2026 - To: 31 October 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 
