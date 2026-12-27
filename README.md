@@ -20,7 +20,7 @@
 
   <img src="assets/mongodb-overview-core-concepts-and-architecture(1).png" width="120" alt="MongoDB Skill - Overview"/>
 
-  <h3>⏱ This Week I Coded</h3>
+
 
 
 
